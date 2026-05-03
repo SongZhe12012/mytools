@@ -1,0 +1,29 @@
+[project]
+name = "mytools"
+version = "0.1.0"
+description = "我的小工具集,含有一些常用的命令行工具和GUI工具,支持懒加载。"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [
+{name = "宋喆", email = "songzhe12012@163.com"}
+]
+keywords = ["mytools", "command-line-tool", "gui-tool"]
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.3.3",
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "pydantic>=2.13.3",
+    "pyqt5==5.15.11",
+    "pyqt5-qt5==5.15.2",
+    "pyqt5-sip==12.17.1",
+    "rich>=15.0.0",
+    "typer>=0.25.1",
+]
+
+[project.urls]
+"Repository" = "https://github.com/SongZhe12012/mytools"
+
+[project.scripts]
+mytools = "mytools.cli:main"
+
